@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="Una carta digital para leer de noche.">
+  <title>Una carta para ti</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-backdrop" aria-hidden="true"><div class="site-backdrop__paper"></div></div>
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-eclipse" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="1.1"/>
+      <path d="M20.5 5.5a11.8 11.8 0 0 0 0 21 12.5 12.5 0 0 1 0-21Z" fill="currentColor"/>
+      <path d="M25 5.2v4.2m-2.1-2.1h4.2" stroke="currentColor" stroke-width="1"/>
+    </symbol>
+    <symbol id="i-down" viewBox="0 0 24 24">
+      <path d="M12 4v15m-6-6 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-left" viewBox="0 0 24 24">
+      <path d="M20 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-right" viewBox="0 0 24 24">
+      <path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24">
+      <path d="M3.5 9.5h4l5-4v13l-5-4h-4zM16 9a4.5 4.5 0 0 1 0 6m2.5-9a8 8 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-play" viewBox="0 0 24 24">
+      <path d="M8 5.5v13l11-6.5z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24">
+      <path d="M8 5v14m8-14v14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="brand" id="home-button" type="button" aria-label="Volver a la portada">
+        <svg aria-hidden="true"><use href="#i-eclipse"/></svg>
+      </button>
+      <div class="header-tools">
+        <button class="icon-button audio-button" id="audio-button" type="button" aria-label="Música de fondo" aria-pressed="false" title="Reproducir música" hidden>
+          <svg aria-hidden="true"><use id="audio-icon" href="#i-play"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="reading-progress" aria-hidden="true"><span id="reading-progress"></span></div>
+  </header>
+
+  <section class="cover" id="portada" aria-labelledby="cover-title">
+    <div class="cover__backdrop" aria-hidden="true"></div>
+    <img class="lirio lirio-izq" src="assets/lirios-izq.png" alt="">
+    <img class="lirio lirio-der" src="assets/lirios-der.png" alt="">
+    <div class="cover__layout">
+      <div class="cover__copy">
+        <p class="eyebrow cover__kicker" id="cover-kicker">Holi, leela, chi? ><</p>
+        <h1 id="cover-title"><span id="cover-title-line">ojala t guste miamol</span><em id="cover-title-accent">te amo mi niña</em></h1>
+      </div>
+      <div class="cover__stage">
+        <button class="chikawa-boton" id="open-letter" type="button">
+          <img src="assets/chikawa.png" alt="">
+          <span id="entry-label">Entrar amoi</span>
+        </button>
+      </div>
+    </div>
+    <footer class="cover__footer">
+      <span id="cover-note">leela despacio miamor</span>
+      <span class="edition">.</span>
+    </footer>
+  </section>
+
+  <main id="experience" hidden>
+    <section class="chapter letter-chapter" id="carta" data-chapter="2" aria-labelledby="letter-title">
+      <div class="letter-hero">
+        <div class="letter-hero__image" aria-hidden="true"></div>
+        <div class="letter-hero__content">
+          <h2 id="letter-title" tabindex="-1"><span id="letter-title-line">Hay cosas que</span><em id="letter-title-accent">qro que leas con calma amoi</em></h2>
+          <button class="scroll-button" id="read-button" type="button">
+            empezar uvu
+            <svg aria-hidden="true"><use href="#i-down"/></svg>
+          </button>
+        </div>
+      </div>
+      <article class="message" id="mensaje" aria-labelledby="recipient-label">
+        <div class="message__heading">
+          <p class="eyebrow"> UwU </p>
+          <p class="recipient" id="recipient-label">Para ti</p>
+        </div>
+        <div class="message__body" id="message-body"></div>
+        <div class="signature">
+          <p id="signoff">Con cariño,</p>
+          <p class="signature__name" id="signature-name">Angel hehe</p>
+          <svg aria-hidden="true" viewBox="0 0 110 12" fill="none"><path d="M1 8C28 1 61 4 109 2M18 11c27-5 58-5 79-5" stroke="currentColor" stroke-width="1"/></svg>
+        </div>
+        <img class="sticker-chico der" src="assets/manga-tonari.png" alt="">
+      </article>
+    </section>
+
+    <section class="chapter gallery-section" id="recuerdos" data-chapter="3" aria-labelledby="gallery-title">
+      <div class="section-shell">
+        <div class="section-heading" data-reveal>
+          <h2 id="gallery-title">fotos fav hehe<em></em> qlinda miamooor</h2>
+        </div>
+        <div class="gallery-track" id="gallery-track" aria-label="Galería de imágenes"></div>
+        <p class="gallery-hint"></p>
+        <img class="sticker-chico der" src="assets/manga-pareja-invierno.png" alt="">
+      </div>
+    </section>
+
+    <section class="chapter keepsake-section" id="dedicatoria" data-chapter="4" aria-label="Dedicatorias">
+      <div class="section-shell">
+        <div class="keepsake-grid" id="keepsake-grid"></div>
+      </div>
+    </section>
+
+    <section class="chapter vinyl-section" id="vinilos" data-chapter="5" aria-label="Vinilos">
+      <div class="section-shell">
+        <p class="vinyl-dedication">Te las dedico miamor, tiamo mucho</p>
+        <div class="vinyl-grid" id="vinyl-grid"></div>
+        <p class="visually-hidden" id="vinyl-status" role="status" aria-live="polite"></p>
+        <img class="sticker-chico " src="assets/manga-abrazo.png" alt="">
+      </div>
+    </section>
+
+    <section class="chapter ending" id="final" data-chapter="6" aria-labelledby="ending-title">
+      <div class="ending__backdrop" aria-hidden="true"></div>
+      <div class="ending__content" data-reveal>
+        <p class="brillito" aria-hidden="true">✧ ♡ ✧</p>
+        <h2 id="ending-title">Guardala<em>Siempre que te sientas mal, vuelve</em></h2>
+        <p class="ending__line" id="ending-line">Gracias por leer esto mi amor</p>
+        <button class="outline-button" id="back-home" type="button">
+          pikale y vas al principio
+          <svg aria-hidden="true"><use href="#i-left"/></svg>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Imagen ampliada">
+    <div class="lightbox__top">
+      <span class="eyebrow" id="lightbox-count">01 / 04</span>
+      <button class="icon-button" id="lightbox-close" type="button" aria-label="Cerrar imagen">
+        <svg aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <img id="lightbox-image" alt="">
+    <div class="lightbox__bottom">
+      <p id="lightbox-caption"></p>
+      <div class="lightbox__nav">
+        <button class="icon-button" id="lightbox-prev" type="button" aria-label="Imagen anterior">
+          <svg aria-hidden="true"><use href="#i-left"/></svg>
+        </button>
+        <button class="icon-button" id="lightbox-next" type="button" aria-label="Imagen siguiente">
+          <svg aria-hidden="true"><use href="#i-right"/></svg>
+        </button>
+      </div>
+    </div>
+  </dialog>
+  <p class="toast" id="toast" role="status" hidden></p>
+  <noscript><p class="noscript">Activa JavaScript para abrir la carta.</p></noscript>
+  <script src="script.js"></script>
+</body>
+</html>
