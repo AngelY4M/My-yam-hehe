@@ -1,0 +1,64 @@
+CARTA NOCTURNA
+
+Abrir la página
+1. Abre la carpeta carta-nocturna en Visual Studio Code.
+2. Abre index.html en tu navegador para ver la página.
+   No necesitas instalar paquetes.
+
+Personalizar
+1. Abre script.js.
+2. Cambia los textos dentro de CONFIG, al principio del archivo.
+   En photos, "number" cambia el número y "caption" el nombre bajo cada foto.
+   En vinyls, cambia title y file para cada disco. Coloca las imágenes 5 a 8
+   en assets con los nombres indicados en CONFIG.vinyls. Pon los audios
+   cancion1.mp3 a cancion8.mp3 en assets para reproducirlos.
+   vinylVolume controla el volumen de los discos entre 0 y 1.
+   Para cambiar el texto de los cuatro marcos, edita el campo text de cada
+   elemento de keepsakes en script.js. También puedes añadir title, image
+   e imageAlt. Los textos no se editan desde la página.
+   Los párrafos de la carta se conservan en paragraphs. La imagen 5 queda
+   partida alrededor de esos párrafos. Los recortes de manga se distribuyen
+   dentro de los cuatro marcos de fotos existentes; los marcos de dedicatoria
+   quedan libres para texto.
+3. Reemplaza estas cuatro imágenes dentro de assets.
+   foto-01.jpg
+   foto-02.jpg
+   foto-03.jpg
+   foto-04.jpg
+   Conserva los nombres o escribe tus rutas en el campo file de photos.
+4. Guarda los cambios y recarga el navegador.
+
+La apariencia se cambia en styles.css. Los colores principales están
+al comienzo del archivo, dentro de :root.
+
+El fondo se configura en CONFIG.scenes, al principio de script.js.
+La imagen de fondo se adapta a la pantalla. Ajusta --paper-blur para
+cambiar el desenfoque y --paper-shade para oscurecerla un poco más.
+Los tonos y el diseño general se ajustan en :root de styles.css.
+Los bordes de las fotos están en assets/marco-01-vertical.png y
+marco-02.png a marco-04.png. La máscara de la foto 1 ya está integrada en
+styles.css para que se vea al abrir index.html como archivo local.
+Las fotos conservan parte de su color. El campo position de cada foto
+ajusta el encuadre, por ejemplo "50% 35%". Al ampliarlas se ve la foto completa.
+
+La portada tiene un botón para entrar. Al tocarlo, la página se
+desvanece y aparece la carta.
+
+Música de fondo en bucle
+La canción Fondo.mp3 está en assets y configurada en script.js.
+La página intenta iniciarla al abrir; si el navegador lo bloquea, empieza
+al tocar «Entrar amoi». El botón superior permite pausarla y reanudarla.
+Para cambiarla, guarda otro audio en assets y modifica audioFile en CONFIG.
+Puedes ajustar audioVolume entre 0 y 1. En iPhone, el volumen depende
+   del dispositivo y Safari puede ignorar ese ajuste.
+
+Usa una canción que tengas permiso de utilizar. Para el HTML independiente,
+pon la canción junto al HTML y escribe su nombre en audioFile, o conserva
+la carpeta assets junto al HTML si usas la ruta del ejemplo.
+
+Para compartirla como enlace
+Publica la carpeta completa en un servicio de alojamiento de páginas
+estáticas. index.html debe quedar junto a styles.css, script.js y assets.
+En iPhone, abre el enlace publicado en Safari.
+
+Las cuatro fotos iniciales son ejemplos. Puedes sustituirlas por las tuyas.
